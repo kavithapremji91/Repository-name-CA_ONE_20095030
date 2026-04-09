@@ -1,0 +1,14 @@
+D:\20095030\Que2\bin\Debug\net10.0\PeriodicTableApp.exe
+D:\20095030\Que2\bin\Debug\net10.0\PeriodicTableApp.deps.json
+D:\20095030\Que2\bin\Debug\net10.0\PeriodicTableApp.runtimeconfig.json
+D:\20095030\Que2\bin\Debug\net10.0\PeriodicTableApp.dll
+D:\20095030\Que2\bin\Debug\net10.0\PeriodicTableApp.pdb
+D:\20095030\Que2\obj\Debug\net10.0\PeriodicTableApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\20095030\Que2\obj\Debug\net10.0\PeriodicTableApp.AssemblyInfoInputs.cache
+D:\20095030\Que2\obj\Debug\net10.0\PeriodicTableApp.AssemblyInfo.cs
+D:\20095030\Que2\obj\Debug\net10.0\PeriodicTableApp.csproj.CoreCompileInputs.cache
+D:\20095030\Que2\obj\Debug\net10.0\PeriodicTableApp.dll
+D:\20095030\Que2\obj\Debug\net10.0\refint\PeriodicTableApp.dll
+D:\20095030\Que2\obj\Debug\net10.0\PeriodicTableApp.pdb
+D:\20095030\Que2\obj\Debug\net10.0\PeriodicTableApp.genruntimeconfig.cache
+D:\20095030\Que2\obj\Debug\net10.0\ref\PeriodicTableApp.dll

@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Que1", "Que1", "{4CED375D-7039-4F45-8FE4-7ACD2501968C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChurrosApp", "Que1\ChurrosApp\ChurrosApp.csproj", "{3793EAE8-A027-6435-421C-4D4197880DF0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3793EAE8-A027-6435-421C-4D4197880DF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3793EAE8-A027-6435-421C-4D4197880DF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3793EAE8-A027-6435-421C-4D4197880DF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3793EAE8-A027-6435-421C-4D4197880DF0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3793EAE8-A027-6435-421C-4D4197880DF0} = {4CED375D-7039-4F45-8FE4-7ACD2501968C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1EEE2781-0B55-4328-BF4C-594D4218FB67}
+	EndGlobalSection
+EndGlobal
